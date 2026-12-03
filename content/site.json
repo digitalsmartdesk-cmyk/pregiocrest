@@ -1,0 +1,27 @@
+{
+  "name": "Pregio Crest",
+  "tagline": "Signature Real Estate",
+  "promise": "Discreet. Researched. Protected.",
+  "contact": {
+    "address": [
+      "[Office address line 1]",
+      "[City, PIN code]"
+    ],
+    "phone": "[+91 phone]",
+    "email": "[email]",
+    "whatsapp": "https://wa.me/[number]",
+    "hours": "[Monday to Saturday, by appointment]",
+    "mapEmbed": "[Google Maps embed URL]",
+    "privacyEmail": "[privacy email]",
+    "grievanceOfficer": "[Name, email — DPDP Act]"
+  },
+  "rera": [
+    "[RERA No. — State]",
+    "[RERA No. — State]"
+  ],
+  "social": {
+    "linkedin": "https://www.linkedin.com/company/[handle]",
+    "instagram": "https://www.instagram.com/[handle]"
+  },
+  "responseTime": "[two working days]"
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pregio Crest — site header</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#123524}a:hover{color:#1B4632}
+</style>
+</helmet>
+<header class="site-header pc" style="font-family: 'Inter', system-ui, sans-serif; color: #2B2B2B">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap header-row">
+<a class="brand" href="Main.dc.html" aria-label="Pregio Crest, home">
+<img src="../assets/brand/logo.png" alt="Pregio Crest — Signature Real Estate" style="height: 54px; width: auto">
+</a>
+<nav aria-label="Main">
+<ul class="site-nav {{navState}}" id="site-nav">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="7">
+<li><a href="{{l.href}}" class="{{l.cls}}" aria-current="{{l.current}}">{{l.label}}</a></li>
+</sc-for>
+<li class="nav-cta-mobile"><a class="btn btn-primary btn-sm" href="PrivateCircle.dc.html">Join the Private Circle</a></li>
+</ul>
+</nav>
+<div style="display: flex; align-items: center; gap: 16px">
+<a class="btn btn-primary btn-sm header-cta" href="PrivateCircle.dc.html">Private Circle</a>
+<button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="{{expanded}}" onClick="{{toggle}}">
+<span>{{toggleLabel}}</span>
+<svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><line x1="0" y1="1" x2="22" y2="1"></line><line x1="0" y1="7" x2="22" y2="7"></line><line x1="6" y1="13" x2="22" y2="13"></line></svg>
+</button>
+</div>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":"enum","options":["home","collection","advisory","standard","research","owners","about","contact","circle"],"default":"home"},"$preview":{"width":1440,"height":100}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { open: false }; }
+  renderVals() {
+    const active = this.props.active ?? 'home';
+    const items = [
+      ['collection', 'Collection', 'Collection.dc.html'],
+      ['advisory', 'Advisory', 'Advisory.dc.html'],
+      ['standard', 'Our Standard', 'Standard.dc.html'],
+      ['research', 'Research', 'Research.dc.html'],
+      ['owners', 'For Owners', 'Owners.dc.html'],
+      ['about', 'About', 'About.dc.html'],
+      ['contact', 'Contact', 'Contact.dc.html']
+    ];
+    const open = this.state.open;
+    return {
+      links: items.map(([key, label, href]) => ({
+        label, href,
+        cls: key === active ? 'is-active' : '',
+        current: key === active ? 'page' : undefined
+      })),
+      navState: open ? 'is-open' : '',
+      expanded: open ? 'true' : 'false',
+      toggleLabel: open ? 'Close' : 'Menu',
+      toggle: () => this.setState({ open: !open })
+    };
+  }
+}
+</script>
+</body>
+</html>

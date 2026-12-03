@@ -1,0 +1,27 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-12-02T19:20:00Z"},
+  "title": "Pregio Crest — Website",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Header.dc.html": {"x": 0, "y": -900, "w": 1440, "h": 100, "title": "Component · Site header"},
+    "Footer.dc.html": {"x": 1520, "y": -900, "w": 1440, "h": 560, "title": "Component · Site footer"},
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1440, "h": 5200, "title": "1 · Home", "expand": "fill", "is_interactive": true},
+    "Collection.dc.html": {"x": 1520, "y": 0, "w": 1440, "h": 3300, "title": "2 · The Signature Collection", "expand": "fill", "is_interactive": true},
+    "Property.dc.html": {"x": 3040, "y": 0, "w": 1440, "h": 3500, "title": "3 · Property detail (template)", "expand": "fill", "is_interactive": true},
+    "Advisory.dc.html": {"x": 4560, "y": 0, "w": 1440, "h": 3500, "title": "4 · Advisory services", "expand": "fill", "is_interactive": true},
+    "Standard.dc.html": {"x": 6080, "y": 0, "w": 1440, "h": 4300, "title": "5 · Our Standard", "expand": "fill", "is_interactive": true},
+    "Research.dc.html": {"x": 7600, "y": 0, "w": 1440, "h": 3000, "title": "6 · Research", "expand": "fill", "is_interactive": true},
+    "Owners.dc.html": {"x": 9120, "y": 0, "w": 1440, "h": 3100, "title": "7 · For Owners", "expand": "fill", "is_interactive": true},
+    "About.dc.html": {"x": 10640, "y": 0, "w": 1440, "h": 3000, "title": "8 · About", "expand": "fill", "is_interactive": true},
+    "PrivateCircle.dc.html": {"x": 12160, "y": 0, "w": 1440, "h": 2500, "title": "9 · Private Circle", "expand": "fill", "is_interactive": true},
+    "Contact.dc.html": {"x": 13680, "y": 0, "w": 1440, "h": 2100, "title": "10 · Contact", "expand": "fill", "is_interactive": true}
+  },
+  "order": ["Main.dc.html", "Header.dc.html", "Footer.dc.html", "Collection.dc.html", "Property.dc.html", "Advisory.dc.html", "Standard.dc.html", "Research.dc.html", "Owners.dc.html", "About.dc.html", "PrivateCircle.dc.html", "Contact.dc.html"],
+  "notes": {
+    "seo": {"x": -800, "y": 0, "w": 680, "size": "s", "fill": "gray", "text": "SEO — page titles and meta descriptions\n\nHome — Pregio Crest | Signature Real Estate\nAdvisory and brokerage for India's rare, nature-led homes of ₹5 crore and above: hillside estates, lakeside enclaves and forest-edge retreats.\n\nThe Signature Collection — The Signature Collection | Pregio Crest\nCollection No. 1: a private selection of hillside, lakeside and forest-edge homes. Full details for members of the Private Circle.\n\nProperty (template) — [Property name], [Location area] | Pregio Crest\n[Asset class] in [location area]. Title, environment and site verified. Price on request.\n\nAdvisory — Advisory Services | Pregio Crest\nBuy-side advisory, sell-side exclusive mandates and property search mandates for homes of ₹5 crore and above.\n\nOur Standard — Our Standard | Pregio Crest\nThe Signature Asset tests, the verification dossier, escrow-protected payments and our code of conduct.\n\nResearch — Research | Pregio Crest\nThe Rare Address Report and the Cities Survey: research on India's rare, nature-led homes.\n\nFor Owners — Sell a Rare Home in Confidence | Pregio Crest\nConfidential valuation, no portal listings, and buyers vetted before they see your home.\n\nAbout — About Pregio Crest\nOur philosophy and our founders.\n\nPrivate Circle — Join the Private Circle | Pregio Crest\nRequest membership for private access to the Signature Collection.\n\nContact — Contact | Pregio Crest\nSpeak with Pregio Crest in confidence.\n\nOpen Graph: 1200×630 image per page (default: hero landscape with logo). Replace with commissioned photography."},
+    "build": {"x": -800, "y": 1100, "w": 680, "size": "s", "fill": "orange", "text": "Notes for the team\n\n• All landscape images are placeholders, marked 'Replace with commissioned photography'.\n• Gold bracketed text = content still to be supplied ([address], [RERA No.], founders, report editions).\n• Collection cards and Research reports are data lists inside each page — one entry per property or report — so they map directly onto CMS collections when built.\n• Header and footer are shared components (top row): edit once, every page updates.\n• Signature Asset tests and the code of conduct are drafts for the team to confirm.\n• Forms: every form has a DPDP Act 2023 consent checkbox, a privacy notice and an on-page confirmation. No pop-ups.\n• Never show prices or exact addresses publicly."}
+  },
+  "designSystems": []
+}

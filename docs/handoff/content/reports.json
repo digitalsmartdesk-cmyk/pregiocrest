@@ -1,0 +1,25 @@
+{
+  "_note": "Research library. Add a new edition by adding an entry. 'file' is delivered only after the download form is submitted.",
+  "reports": [
+    {
+      "id": "rare-address-report",
+      "kind": "Annual study",
+      "title": "The Rare Address Report",
+      "edition": "[Edition 2026]",
+      "summary": "Where India's nature-led luxury homes are found, how they are held, and why so few come to market.",
+      "meta": "[Page count] · [Publication month]",
+      "cover": "/assets/img/hills-1.jpg",
+      "file": "[rare-address-report.pdf]"
+    },
+    {
+      "id": "cities-survey",
+      "kind": "Survey",
+      "title": "The Cities Survey",
+      "edition": "[Edition 2026]",
+      "summary": "Where buyers of rare homes live and work, and how far they will travel for a second home.",
+      "meta": "[Page count] · [Publication month]",
+      "cover": "/assets/img/lake-1.jpg",
+      "file": "[cities-survey.pdf]"
+    }
+  ]
+}

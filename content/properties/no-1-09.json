@@ -1,0 +1,39 @@
+{
+  "code": "1.09",
+  "name": "[Property name]",
+  "assetClass": "forest-edge",
+  "cardImage": "/assets/img/forest-1.jpg",
+  "cardAlt": "Forest edge and meadow (placeholder image)",
+  "locationArea": "Near Kanha, Madhya Pradesh",
+  "facts": "Retreat in wildlife country · [x] acres · [x] sq ft built",
+  "headline": "[A one-line sense of the place — e.g. a house that faces the sunrise]",
+  "story": [
+    "[Opening paragraph: how the home sits on its land, the light, the view.]",
+    "[Second paragraph: the history of the house, how it has been kept, and how it is lived in today. 150–250 words in total. Calm, factual, no superlatives.]"
+  ],
+  "landArea": "[x.x] acres",
+  "builtArea": "[x,xxx] sq ft",
+  "setting": "[Setting]",
+  "nearestCity": {
+    "name": "[City]",
+    "distance": "[xx] km, about [x] hr by road"
+  },
+  "nearestAirport": {
+    "name": "[Airport]",
+    "distance": "[xxx] km, about [x] hr by road"
+  },
+  "gallery": [
+    {
+      "image": "/assets/img/forest-1.jpg",
+      "alt": "Forest edge and meadow (placeholder image)"
+    }
+  ],
+  "dossier": {
+    "title": "Ownership chain and encumbrances reviewed by [law firm].",
+    "environment": "Zoning, forest and water checks completed.",
+    "site": "Access, boundaries and structure surveyed.",
+    "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+  },
+  "published": true,
+  "sample": true
+}

@@ -1,0 +1,355 @@
+{
+  "_note": "SAMPLE entries for Collection No. 1 — replace with real homes. Fields listed in _membersOnly must never be sent to the browser for visitors who are not signed-in Private Circle members. There is NO price field by design: every home shows 'Price on request'. Never store or render an exact address in public content.",
+  "_membersOnly": [
+    "locationArea",
+    "facts",
+    "landArea",
+    "builtArea",
+    "setting",
+    "nearestCity",
+    "nearestAirport",
+    "story",
+    "gallery"
+  ],
+  "collection": {
+    "number": 1,
+    "title": "Collection No. 1"
+  },
+  "assetClasses": [
+    {
+      "id": "hillside",
+      "label": "Hillside Estates",
+      "short": "Hillside",
+      "line": "Homes held above the mist line, with long views and cool air."
+    },
+    {
+      "id": "lakeside",
+      "label": "Lakeside Enclaves",
+      "short": "Lakeside",
+      "line": "Private grounds beside still water, set apart from the busy shore."
+    },
+    {
+      "id": "forest-edge",
+      "label": "Forest-Edge Retreats",
+      "short": "Forest-edge",
+      "line": "Quiet homes where cultivated land meets forest and wildlife country."
+    }
+  ],
+  "properties": [
+    {
+      "code": "1.01",
+      "slug": "no-1-01",
+      "assetClass": "hillside",
+      "locationArea": "Kumaon Hills, Uttarakhand",
+      "name": "[Property name]",
+      "facts": "Ridge-top estate · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/hills-1.jpg",
+      "gallery": [
+        "/assets/img/hills-1.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.02",
+      "slug": "no-1-02",
+      "assetClass": "lakeside",
+      "locationArea": "Mulshi, near Pune",
+      "name": "[Property name]",
+      "facts": "Lake frontage · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/lake-1.jpg",
+      "gallery": [
+        "/assets/img/lake-1.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.03",
+      "slug": "no-1-03",
+      "assetClass": "forest-edge",
+      "locationArea": "Kodagu, Karnataka",
+      "name": "[Property name]",
+      "facts": "Estate bordering forest · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/forest-1.jpg",
+      "gallery": [
+        "/assets/img/forest-1.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.04",
+      "slug": "no-1-04",
+      "assetClass": "hillside",
+      "locationArea": "Coonoor, Nilgiris",
+      "name": "[Property name]",
+      "facts": "Heritage bungalow · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/verandah.jpg",
+      "gallery": [
+        "/assets/img/verandah.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.05",
+      "slug": "no-1-05",
+      "assetClass": "lakeside",
+      "locationArea": "Udaipur environs, Rajasthan",
+      "name": "[Property name]",
+      "facts": "Private lakeside grounds · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/lake-2.jpg",
+      "gallery": [
+        "/assets/img/lake-2.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.06",
+      "slug": "no-1-06",
+      "assetClass": "forest-edge",
+      "locationArea": "Wayanad, Kerala",
+      "name": "[Property name]",
+      "facts": "Retreat at the forest line · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/forest-2.jpg",
+      "gallery": [
+        "/assets/img/forest-2.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.07",
+      "slug": "no-1-07",
+      "assetClass": "hillside",
+      "locationArea": "Kasauli, Himachal Pradesh",
+      "name": "[Property name]",
+      "facts": "Valley-view estate · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/hills-2.jpg",
+      "gallery": [
+        "/assets/img/hills-2.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.08",
+      "slug": "no-1-08",
+      "assetClass": "lakeside",
+      "locationArea": "Bhimtal, Uttarakhand",
+      "name": "[Property name]",
+      "facts": "Enclave above the water · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/lake-1.jpg",
+      "gallery": [
+        "/assets/img/lake-1.jpg"
+      ],
+      "published": true,
+      "sample": true
+    },
+    {
+      "code": "1.09",
+      "slug": "no-1-09",
+      "assetClass": "forest-edge",
+      "locationArea": "Near Kanha, Madhya Pradesh",
+      "name": "[Property name]",
+      "facts": "Retreat in wildlife country · [x] acres · [x] sq ft built",
+      "landArea": "[x.x] acres",
+      "builtArea": "[x,xxx] sq ft",
+      "setting": "[Setting]",
+      "nearestCity": {
+        "name": "[City]",
+        "distance": "[xx] km, about [x] hr by road"
+      },
+      "nearestAirport": {
+        "name": "[Airport]",
+        "distance": "[xxx] km, about [x] hr by road"
+      },
+      "story": [
+        "[Opening paragraph]",
+        "[Second paragraph]"
+      ],
+      "dossier": {
+        "title": "Ownership chain and encumbrances reviewed by [law firm].",
+        "environment": "Zoning, forest and water checks completed.",
+        "site": "Access, boundaries and structure surveyed.",
+        "ownershipCost": "Annual taxes, upkeep and staffing estimated."
+      },
+      "cardImage": "/assets/img/forest-1.jpg",
+      "gallery": [
+        "/assets/img/forest-1.jpg"
+      ],
+      "published": true,
+      "sample": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env*.local
+# Form submissions, consent records and member data (personal data: never commit)
+.data/
+# Report PDFs are added through the CMS; keep the folder
+private/reports/*
+!private/reports/.gitkeep

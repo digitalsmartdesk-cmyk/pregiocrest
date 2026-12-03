@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Signature Collection | Pregio Crest</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#123524}a:hover{color:#1B4632}
+.filter{min-height:44px;padding:0 20px;border:1px solid rgba(18,53,36,.3);background:transparent;font-family:'Montserrat',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#123524;cursor:pointer;transition:all .4s cubic-bezier(.2,.7,.2,1)}
+.filter:hover{border-color:#123524}
+.filter[aria-pressed="true"]{background:#123524;color:#F7F3EA;border-color:#123524}
+.veil{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px}
+</style>
+</helmet>
+<div class="pc" style="font-family: 'Inter', system-ui, sans-serif; color: #2B2B2B; background: #FFFFFF">
+<dc-import name="Header" active="collection" hint-size="100%,85px"></dc-import>
+<main id="main">
+
+<section class="section-tight" aria-labelledby="col-title" style="padding-top: clamp(72px, 8vw, 120px)">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 32px 96px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p class="eyebrow rise">The Signature Collection</p>
+<h1 id="col-title" class="h1 rise d1">Collection No. 1</h1>
+</div>
+<p class="lead rise d2">A private selection of hillside, lakeside and forest-edge homes. Locations and details are shared with members of the Private Circle. Every price is on request.</p>
+</div>
+</section>
+
+<section aria-label="Filter and membership" style="border-top: 1px solid rgba(18,53,36,0.16); border-bottom: 1px solid rgba(18,53,36,0.16)">
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; padding-top: 20px; padding-bottom: 20px">
+<div role="group" aria-label="Filter by asset class" style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="4">
+<button type="button" class="filter" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}">{{f.label}}</button>
+</sc-for>
+</div>
+<sc-if value="{{locked}}" hint-placeholder-val="{{ true }}">
+<p class="small" style="display: flex; align-items: center; gap: 10px">
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8A6420" stroke-width="1.3" aria-hidden="true"><rect x="3" y="7" width="10" height="7"></rect><path d="M5 7V5a3 3 0 0 1 6 0v2"></path></svg>
+<span>Members of the Private Circle see full details. <a href="PrivateCircle.dc.html" style="color: #123524">Request membership</a> · <a href="#sign-in" style="color: #123524">Sign in</a></span>
+</p>
+</sc-if>
+<sc-if value="{{member}}" hint-placeholder-val="{{ false }}">
+<p class="small">Signed in as a member. <span class="placeholder">[Member name]</span></p>
+</sc-if>
+</div>
+</section>
+
+<section class="section-tight" aria-label="Homes in Collection No. 1">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 28px">
+<p class="small" style="color: #8A6420">Sample entries shown. Replace with the homes in Collection No. 1.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 56px 32px">
+<sc-for list="{{shown}}" as="p" hint-placeholder-count="9">
+<a class="card" href="Property.dc.html" aria-label="{{p.aria}}">
+<div class="frame" style="aspect-ratio: 4 / 3"><img src="{{p.img}}" alt="{{p.alt}}"><span class="ph-tag">Replace with commissioned photography</span></div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<p class="eyebrow">{{p.cls}}</p>
+<p class="small" style="font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 0.14em">No. {{p.code}}</p>
+</div>
+<div style="position: relative">
+<div class="{{detailClass}}" aria-hidden="{{hideDetails}}" style="display: flex; flex-direction: column; gap: 6px">
+<h2 class="h3" style="font-size: 26px">{{p.area}}</h2>
+<p class="small">{{p.facts}}</p>
+</div>
+<sc-if value="{{locked}}" hint-placeholder-val="{{ true }}">
+<div class="veil"><span style="font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #123524; background: rgba(255,255,255,0.88); padding: 8px 12px">Members of the Private Circle see full details</span></div>
+</sc-if>
+</div>
+<hr class="rule-full">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; color: #123524">Price on request</p>
+</div>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="section bg-ivory" aria-labelledby="join-title" style="background: #F7F3EA">
+<div class="wrap-narrow" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+<hr class="rule">
+<h2 id="join-title" class="h2">Membership is by request.</h2>
+<p class="lead" style="max-width: 560px">Members see each home's location and dossier summary, and hear of new homes before they are made public.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding-top: 8px">
+<a class="btn btn-primary" href="PrivateCircle.dc.html">Join the Private Circle</a>
+<a class="btn btn-ghost" href="#sign-in">Member sign in</a>
+</div>
+</div>
+</section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"memberView":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { filter: 'all' }; }
+  renderVals() {
+    const IMG = {
+      hills1: '../assets/img/hills-1.jpg', hills2: '../assets/img/hills-2.jpg', hero: '../assets/img/hero-hills.jpg',
+      lake1: '../assets/img/lake-1.jpg', lake2: '../assets/img/lake-2.jpg',
+      forest1: '../assets/img/forest-1.jpg', forest2: '../assets/img/forest-2.jpg', verandah: '../assets/img/verandah.jpg'
+    };
+    // Collection No. 1 — one entry per home. Location area only, never an exact address or price.
+    const properties = [
+      { code: '1.01', key: 'hill', cls: 'Hillside Estates', area: 'Kumaon Hills, Uttarakhand', facts: 'Ridge-top estate · [x] acres · [x] sq ft built', img: IMG.hills1, alt: 'Misty hill ridges (placeholder image)' },
+      { code: '1.02', key: 'lake', cls: 'Lakeside Enclaves', area: 'Mulshi, near Pune', facts: 'Lake frontage · [x] acres · [x] sq ft built', img: IMG.lake1, alt: 'Still lake at dawn (placeholder image)' },
+      { code: '1.03', key: 'forest', cls: 'Forest-Edge Retreats', area: 'Kodagu, Karnataka', facts: 'Estate bordering forest · [x] acres · [x] sq ft built', img: IMG.forest1, alt: 'Forest edge and meadow (placeholder image)' },
+      { code: '1.04', key: 'hill', cls: 'Hillside Estates', area: 'Coonoor, Nilgiris', facts: 'Heritage bungalow · [x] acres · [x] sq ft built', img: IMG.verandah, alt: 'Bungalow verandah over the hills (placeholder image)' },
+      { code: '1.05', key: 'lake', cls: 'Lakeside Enclaves', area: 'Udaipur environs, Rajasthan', facts: 'Private lakeside grounds · [x] acres · [x] sq ft built', img: IMG.lake2, alt: 'Lake with low hills (placeholder image)' },
+      { code: '1.06', key: 'forest', cls: 'Forest-Edge Retreats', area: 'Wayanad, Kerala', facts: 'Retreat at the forest line · [x] acres · [x] sq ft built', img: IMG.forest2, alt: 'Wooded slope and meadow (placeholder image)' },
+      { code: '1.07', key: 'hill', cls: 'Hillside Estates', area: 'Kasauli, Himachal Pradesh', facts: 'Valley-view estate · [x] acres · [x] sq ft built', img: IMG.hills2, alt: 'Hills in golden haze (placeholder image)' },
+      { code: '1.08', key: 'lake', cls: 'Lakeside Enclaves', area: 'Bhimtal, Uttarakhand', facts: 'Enclave above the water · [x] acres · [x] sq ft built', img: IMG.lake1, alt: 'Still lake at dawn (placeholder image)' },
+      { code: '1.09', key: 'forest', cls: 'Forest-Edge Retreats', area: 'Near Kanha, Madhya Pradesh', facts: 'Retreat in wildlife country · [x] acres · [x] sq ft built', img: IMG.forest1, alt: 'Forest edge and meadow (placeholder image)' }
+    ];
+    const member = this.props.memberView ?? false;
+    const f = this.state.filter;
+    const opts = [['all', 'All homes'], ['hill', 'Hillside'], ['lake', 'Lakeside'], ['forest', 'Forest-edge']];
+    return {
+      filters: opts.map(([k, label]) => ({ label, pressed: f === k ? 'true' : 'false', pick: () => this.setState({ filter: k }) })),
+      shown: properties.filter((p) => f === 'all' || p.key === f).map((p) => ({ ...p, aria: member ? `No. ${p.code}, ${p.cls}, ${p.area}` : `No. ${p.code}, ${p.cls}. Details for members.` })),
+      member,
+      locked: !member,
+      detailClass: member ? '' : 'blurred',
+      hideDetails: member ? 'false' : 'true'
+    };
+  }
+}
+</script>
+</body>
+</html>

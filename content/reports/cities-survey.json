@@ -1,0 +1,10 @@
+{
+  "kind": "Survey",
+  "title": "The Cities Survey",
+  "edition": "[Edition 2026]",
+  "summary": "Where buyers of rare homes live and work, and how far they will travel for a second home.",
+  "meta": "[Page count] · [Publication month]",
+  "cover": "/assets/img/lake-1.jpg",
+  "file": "[cities-survey.pdf]",
+  "order": 2
+}

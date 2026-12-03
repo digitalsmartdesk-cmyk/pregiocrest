@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Research | Pregio Crest</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#123524}a:hover{color:#1B4632}
+.cover{position:relative;aspect-ratio:3/4;background:#123524;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,40px)}
+.cover img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38}
+</style>
+</helmet>
+<div class="pc" style="font-family: 'Inter', system-ui, sans-serif; color: #2B2B2B; background: #FFFFFF">
+<dc-import name="Header" active="research" hint-size="100%,85px"></dc-import>
+<main id="main">
+
+<section class="section" aria-labelledby="res-title" style="padding-bottom: clamp(40px, 5vw, 72px)">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 32px 96px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p class="eyebrow rise">Research</p>
+<h1 id="res-title" class="h1 rise d1">What we learn, we publish.</h1>
+</div>
+<p class="lead rise d2">Our studies of India's rare, nature-led homes and the cities their buyers live in. Each is free to download after a short form.</p>
+</div>
+</section>
+
+<section class="section-tight" aria-label="Reports">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 64px 48px">
+<sc-for list="{{reports}}" as="r" hint-placeholder-count="2">
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 32px; align-items: start">
+<div class="cover on-dark">
+<img class="bg" src="{{r.img}}" alt="">
+<p class="eyebrow on-dark" style="position: relative; font-size: 10px">Pregio Crest Research</p>
+<div style="position: relative; display: flex; flex-direction: column; gap: 12px">
+<hr class="rule">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.05; color: #F7F3EA">{{r.title}}</p>
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #D4AF63">{{r.edition}}</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p class="eyebrow">{{r.kind}}</p>
+<h2 class="h3">{{r.title}}</h2>
+<p class="body">{{r.summary}}</p>
+<p class="small" style="color: #8A6420">{{r.meta}}</p>
+<div style="padding-top: 6px"><a class="btn btn-ghost btn-sm" href="#request" onClick="{{r.pick}}">Request the report</a></div>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+
+<section id="request" class="section bg-ivory" aria-labelledby="req-title" style="background: #F7F3EA">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px 96px; align-items: flex-start">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p class="eyebrow">Download</p>
+<h2 id="req-title" class="h2">Request a copy</h2>
+<p class="body">Tell us a little about yourself and we will open the download straight away. Wealth managers, lawyers and CAs are welcome to share reports with clients.</p>
+</div>
+<div style="flex: 999 1 560px; min-width: 0">
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<form class="form" onSubmit="{{submit}}">
+<div class="field full"><label for="r-report">Report</label>
+<select class="input" id="r-report" name="report" value="{{report}}" onChange="{{changeReport}}">
+<option value="rare">The Rare Address Report</option>
+<option value="cities">The Cities Survey</option>
+<option value="both">Both reports</option>
+</select></div>
+<div class="field"><label for="r-name">Full name</label><input class="input" id="r-name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="r-email">Email</label><input class="input" id="r-email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="r-role">You are</label>
+<select class="input" id="r-role" name="role" required>
+<option value="">Select</option>
+<option>A buyer</option>
+<option>An owner</option>
+<option>A wealth manager or family office</option>
+<option>A lawyer or CA</option>
+<option>Other</option>
+</select></div>
+<div class="field"><label for="r-org">Organisation <span class="opt">(optional)</span></label><input class="input" id="r-org" name="organisation" autocomplete="organization"></div>
+<label class="consent full"><input type="checkbox" name="consent" required><span>I consent to Pregio Crest using these details to send me this report and, if I choose to hear more, related research.</span></label>
+<p class="privacy-note full">We collect only what is above, use it for this request, and never sell or share it for marketing. You can withdraw consent, or ask us to correct or erase your data, at any time by writing to <span class="placeholder">[privacy email]</span>. Read our <a href="#privacy">privacy notice</a> (Digital Personal Data Protection Act, 2023).</p>
+<div class="full"><button type="submit" class="btn btn-primary">Get the report</button></div>
+</form>
+</sc-if>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<div class="confirm" role="status">
+<p class="eyebrow">Thank you</p>
+<h3 class="h3">Your report is ready.</h3>
+<p class="body">A copy has also been sent to your email.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 6px">
+<sc-for list="{{downloads}}" as="d" hint-placeholder-count="1">
+<a class="btn btn-primary" href="{{d.href}}">Download {{d.title}} (PDF)</a>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+</section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { report: 'rare', sent: false }; }
+  renderVals() {
+    // Research library — one entry per report. Add a new edition by adding an entry.
+    const reports = [
+      { id: 'rare', kind: 'Annual study', title: 'The Rare Address Report', edition: '[Edition 2026]',
+        summary: "Where India's nature-led luxury homes are found, how they are held, and why so few come to market.",
+        meta: '[Page count] · [Publication month]', img: '../assets/img/hills-1.jpg', file: '#[rare-address-report.pdf]' },
+      { id: 'cities', kind: 'Survey', title: 'The Cities Survey', edition: '[Edition 2026]',
+        summary: 'Where buyers of rare homes live and work, and how far they will travel for a second home.',
+        meta: '[Page count] · [Publication month]', img: '../assets/img/lake-1.jpg', file: '#[cities-survey.pdf]' }
+    ];
+    const report = this.state.report;
+    const chosen = report === 'both' ? reports : reports.filter((r) => r.id === report);
+    return {
+      reports: reports.map((r) => ({ ...r, pick: () => this.setState({ report: r.id }) })),
+      report,
+      changeReport: (e) => this.setState({ report: e.target.value }),
+      downloads: chosen.map((r) => ({ title: r.title, href: r.file })),
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      submit: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

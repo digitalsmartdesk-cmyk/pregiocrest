@@ -1,0 +1,56 @@
+{
+  "_note": "Open Graph: 1200×630 image per page; default = hero landscape with logo (replace with commissioned photography).",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Pregio Crest | Signature Real Estate",
+      "description": "Advisory and brokerage for India's rare, nature-led homes of ₹5 crore and above: hillside estates, lakeside enclaves and forest-edge retreats."
+    },
+    {
+      "path": "/collection",
+      "title": "The Signature Collection | Pregio Crest",
+      "description": "Collection No. 1: a private selection of hillside, lakeside and forest-edge homes. Full details for members of the Private Circle."
+    },
+    {
+      "path": "/collection/[slug]",
+      "title": "[Property name], [Location area] | Pregio Crest",
+      "description": "[Asset class] in [location area]. Title, environment and site verified. Price on request.",
+      "noindex": "recommended — see HANDOFF.md §6"
+    },
+    {
+      "path": "/advisory",
+      "title": "Advisory Services | Pregio Crest",
+      "description": "Buy-side advisory, sell-side exclusive mandates and property search mandates for homes of ₹5 crore and above."
+    },
+    {
+      "path": "/our-standard",
+      "title": "Our Standard | Pregio Crest",
+      "description": "The Signature Asset tests, the verification dossier, escrow-protected payments and our code of conduct."
+    },
+    {
+      "path": "/research",
+      "title": "Research | Pregio Crest",
+      "description": "The Rare Address Report and the Cities Survey: research on India's rare, nature-led homes."
+    },
+    {
+      "path": "/owners",
+      "title": "Sell a Rare Home in Confidence | Pregio Crest",
+      "description": "Confidential valuation, no portal listings, and buyers vetted before they see your home."
+    },
+    {
+      "path": "/about",
+      "title": "About Pregio Crest",
+      "description": "Our philosophy and our founders."
+    },
+    {
+      "path": "/private-circle",
+      "title": "Join the Private Circle | Pregio Crest",
+      "description": "Request membership for private access to the Signature Collection."
+    },
+    {
+      "path": "/contact",
+      "title": "Contact | Pregio Crest",
+      "description": "Speak with Pregio Crest in confidence."
+    }
+  ]
+}

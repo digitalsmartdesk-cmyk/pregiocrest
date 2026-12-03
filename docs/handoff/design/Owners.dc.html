@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sell a Rare Home in Confidence | Pregio Crest</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#123524}a:hover{color:#1B4632}
+</style>
+</helmet>
+<div class="pc" style="font-family: 'Inter', system-ui, sans-serif; color: #2B2B2B; background: #FFFFFF">
+<dc-import name="Header" active="owners" hint-size="100%,85px"></dc-import>
+<main id="main">
+
+<section aria-labelledby="own-title" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); background: #F7F3EA">
+<div style="display: flex; flex-direction: column; justify-content: center; gap: 26px; padding: clamp(72px, 8vw, 128px) clamp(20px, 5vw, 96px)">
+<p class="eyebrow rise">For owners</p>
+<h1 id="own-title" class="h1 rise d1">Selling a rare home? Speak to us in confidence.</h1>
+<p class="lead rise d2" style="max-width: 520px">A private sale, prepared with care. Your home is never listed on a portal, and only vetted buyers see it.</p>
+<div class="rise d3" style="padding-top: 6px"><a class="btn btn-primary" href="#enquiry">Begin a confidential enquiry</a></div>
+</div>
+<div class="frame" style="min-height: 520px"><img class="drift" src="../assets/img/verandah.jpg" alt="Verandah of a heritage bungalow looking over the hills (placeholder image)" style="position: absolute; inset: 0"><span class="ph-tag">Replace with commissioned photography</span></div>
+</section>
+
+<section class="section" aria-labelledby="how-title">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p class="eyebrow">How we sell</p>
+<h2 id="how-title" class="h2">Quietly, and to the right buyer.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 48px 56px">
+<div style="display: flex; flex-direction: column; gap: 16px; border-top: 1px solid #B8892E; padding-top: 28px">
+<p class="num">01</p>
+<h3 class="h3">Confidential valuation</h3>
+<p class="body">We assess your home privately, with a written view of value. No one else is told.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; border-top: 1px solid #B8892E; padding-top: 28px">
+<p class="num">02</p>
+<h3 class="h3">No portal listings</h3>
+<p class="body">Your home is released only to members of the Private Circle. It never appears on a property portal.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; border-top: 1px solid #B8892E; padding-top: 28px">
+<p class="num">03</p>
+<h3 class="h3">Buyers vetted first</h3>
+<p class="body">We confirm each buyer's identity and means before they visit. Viewings are by appointment, with us present.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="enquiry" class="section bg-ivory" aria-labelledby="enq-title" style="background: #F7F3EA">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px 96px; align-items: flex-start">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p class="eyebrow">Confidential enquiry</p>
+<h2 id="enq-title" class="h2">Tell us about your home</h2>
+<p class="body">A general area is enough. Please do not share the exact address here. A senior adviser will reply personally.</p>
+<hr class="rule">
+<p class="small">Prefer to talk? Call <span class="placeholder">[phone]</span> or write to <span class="placeholder">[email]</span>.</p>
+</div>
+<div style="flex: 999 1 560px; min-width: 0">
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<form class="form" onSubmit="{{submit}}">
+<div class="field"><label for="o-name">Full name</label><input class="input" id="o-name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="o-email">Email</label><input class="input" id="o-email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="o-mobile">Mobile, with country code</label><input class="input" id="o-mobile" name="mobile" type="tel" autocomplete="tel" required></div>
+<div class="field"><label for="o-area">Location area</label><input class="input" id="o-area" name="area" placeholder="e.g. Coonoor, Nilgiris" required></div>
+<div class="field"><label for="o-type">Type of home</label>
+<select class="input" id="o-type" name="type" required>
+<option value="">Select</option>
+<option>Hillside estate</option>
+<option>Lakeside home</option>
+<option>Forest-edge retreat</option>
+<option>Other</option>
+</select></div>
+<div class="field"><label for="o-time">When might you sell?</label>
+<select class="input" id="o-time" name="timing">
+<option>Within 6 months</option>
+<option>In 6 to 12 months</option>
+<option>Not yet decided</option>
+</select></div>
+<div class="field full"><label for="o-msg">Anything you would like us to know <span class="opt">(optional)</span></label><textarea class="input" id="o-msg" name="message"></textarea></div>
+<fieldset class="field full"><legend class="legend" style="margin-bottom: 10px">How should we contact you?</legend>
+<div class="choices">
+<label class="choice"><input type="radio" name="contact" value="call" checked><span>Call</span></label>
+<label class="choice"><input type="radio" name="contact" value="email"><span>Email</span></label>
+<label class="choice"><input type="radio" name="contact" value="whatsapp"><span>WhatsApp</span></label>
+</div></fieldset>
+<label class="consent full"><input type="checkbox" name="consent" required><span>I consent to Pregio Crest using these details to respond to my enquiry about selling my home.</span></label>
+<p class="privacy-note full">Your enquiry is seen only by our advisers. We use your details for this purpose alone and never sell or share them. You can withdraw consent, or ask us to correct or erase your data, at any time by writing to <span class="placeholder">[privacy email]</span>. Read our <a href="#privacy">privacy notice</a> (Digital Personal Data Protection Act, 2023).</p>
+<div class="full"><button type="submit" class="btn btn-primary">Send in confidence</button></div>
+</form>
+</sc-if>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<div class="confirm" role="status">
+<p class="eyebrow">Received</p>
+<h3 class="h3">Thank you. Your enquiry is with us, in confidence.</h3>
+<p class="body">A senior adviser will contact you within <span class="placeholder">[two working days]</span>, by the method you chose.</p>
+</div>
+</sc-if>
+</div>
+</div>
+</section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3100}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sent: false }; }
+  renderVals() {
+    return {
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      submit: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

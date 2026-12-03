@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About Pregio Crest</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#123524}a:hover{color:#1B4632}
+.portrait{aspect-ratio:4/5;background:#EFE9DC;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#8A6420;border:1px solid rgba(18,53,36,.12)}
+</style>
+</helmet>
+<div class="pc" style="font-family: 'Inter', system-ui, sans-serif; color: #2B2B2B; background: #FFFFFF">
+<dc-import name="Header" active="about" hint-size="100%,85px"></dc-import>
+<main id="main">
+
+<section class="section" aria-labelledby="about-title">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 26px">
+<p class="eyebrow rise">About</p>
+<h1 id="about-title" class="display rise d1" style="max-width: 1000px">A quieter way to buy and sell India's rarest homes.</h1>
+</div>
+</section>
+
+<section aria-label="Landscape" class="wrap">
+<div class="frame" style="aspect-ratio: 21 / 8"><img class="drift" src="../assets/img/lake-2.jpg" alt="A still lake beneath low hills (placeholder image)"><span class="ph-tag">Replace with commissioned photography</span></div>
+</section>
+
+<section class="section" aria-labelledby="phil-title">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 40px 96px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p class="eyebrow">Our philosophy</p>
+<h2 id="phil-title" class="h2 italic">Rare homes deserve patience.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<p class="lead">Most property is sold in volume. The homes we work with are not. Each sits on land that took a long time to become what it is.</p>
+<p class="body">So we work on few transactions and give each one our full attention. We verify a home before we present it. We move every rupee through escrow. And we release homes privately, to people we have met.</p>
+<p class="body">For our first three years, we focus only on Signature Assets: hillside estates, lakeside enclaves and forest-edge retreats of ₹5 crore and above.</p>
+</div>
+</div>
+</section>
+
+<section class="section-tight bg-green on-dark" aria-label="Our promise" style="background: #123524; color: #F7F3EA">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 40px 56px">
+<div style="display: flex; flex-direction: column; gap: 10px"><h3 class="h3">Discreet</h3><p class="small">Your name, your home and your plans stay private.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><h3 class="h3">Researched</h3><p class="small">Every home is checked before it is shown.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><h3 class="h3">Protected</h3><p class="small">Money moves through escrow, never through us.</p></div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="founders-title">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p class="eyebrow">The founders</p>
+<h2 id="founders-title" class="h2">Who you will work with</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 64px 56px">
+<sc-for list="{{founders}}" as="f" hint-placeholder-count="2">
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 28px; align-items: start">
+<div class="portrait" role="img" aria-label="Founder portrait placeholder">
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="20" cy="15" r="7"></circle><path d="M6 36c2-8 8-12 14-12s12 4 14 12"></path></svg>
+<span style="font-family: 'Montserrat', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; text-align: center; padding: 0 16px">Founder photograph</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 class="h3"><span class="placeholder">{{f.name}}</span></h3>
+<p class="eyebrow" style="font-size: 11px">{{f.role}}</p>
+<hr class="rule">
+<p class="body"><span class="placeholder" style="white-space: normal">{{f.bio}}</span></p>
+<div><a class="link" href="{{f.linkedin}}">LinkedIn <span aria-hidden="true">→</span></a></div>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="section bg-ivory" aria-labelledby="about-cta" style="background: #F7F3EA">
+<div class="wrap-narrow" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+<hr class="rule">
+<h2 id="about-cta" class="h2">We would be glad to meet you.</h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding-top: 8px">
+<a class="btn btn-primary" href="Contact.dc.html">Contact us</a>
+<a class="btn btn-ghost" href="PrivateCircle.dc.html">Join the Private Circle</a>
+</div>
+</div>
+</section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // Founders — one entry each.
+    const founders = [
+      { name: '[Founder name]', role: '[Title, e.g. Founder & Managing Partner]', bio: '[Short bio, 60–90 words: background, years in real estate or advisory, what they bring to clients.]', linkedin: 'https://www.linkedin.com/in/[handle]' },
+      { name: '[Founder name]', role: '[Title, e.g. Co-founder & Head of Research]', bio: '[Short bio, 60–90 words: background, years in real estate or advisory, what they bring to clients.]', linkedin: 'https://www.linkedin.com/in/[handle]' }
+    ];
+    return { founders };
+  }
+}
+</script>
+</body>
+</html>
