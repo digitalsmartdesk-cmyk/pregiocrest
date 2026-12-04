@@ -10,3 +10,4 @@ next-env.d.ts
 # Report PDFs are added through the CMS; keep the folder
 private/reports/*
 !private/reports/.gitkeep
+.preview-stash/

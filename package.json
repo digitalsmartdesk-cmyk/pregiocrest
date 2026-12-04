@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test --experimental-strip-types --no-warnings tests/*.test.ts",
     "members": "node --experimental-strip-types --no-warnings scripts/members.ts",
-    "check:gating": "node --experimental-strip-types --no-warnings scripts/check-gating.ts"
+    "check:gating": "node --experimental-strip-types --no-warnings scripts/check-gating.ts",
+    "build:preview": "bash scripts/build-preview.sh"
   },
   "engines": {
     "node": ">=20.9"

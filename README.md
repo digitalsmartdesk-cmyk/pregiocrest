@@ -25,6 +25,16 @@ npm run dev                  # http://localhost:3000, CMS at http://localhost:30
 | `npm run members -- approve <email> ["Name"]` | Approve a request; the member can then sign in |
 | `npm run members -- revoke <email>` | Revoke; takes effect on their next page load |
 
+## Design preview on GitHub Pages
+
+`npm run build:preview` exports a static copy of the public pages to `out/` for design review. The workflow in
+`.github/workflows/pages-preview.yml` publishes it to https://digitalsmartdesk-cmyk.github.io/pregiocrest/ on every push.
+In **Settings → Pages**, set **Source** to **GitHub Actions** once.
+
+The preview has no server, so: nobody can sign in and no members-only data is in the build; forms show a
+"design preview" notice instead of submitting; report downloads, the CMS editor and the sign-in link page are left out;
+every page is `noindex` and `robots.txt` blocks crawling. It is not the production site.
+
 ## Routes
 
 | Route | Source |

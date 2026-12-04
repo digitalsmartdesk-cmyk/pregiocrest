@@ -9,10 +9,15 @@ import { isPlaceholder, Ph } from '@/components/Ph';
 import { PhTag } from '@/components/PhTag';
 import { assetClass } from '@/lib/asset-classes';
 import { getCurrentMember } from '@/lib/auth';
-import { getCollectionSettings, getProperty, getSite, toMemberDetails, toPublicProperty } from '@/lib/content';
+import { getCollectionSettings, getProperties, getProperty, getSite, toMemberDetails, toPublicProperty } from '@/lib/content';
 import { buildMetadata } from '@/lib/metadata';
 
 type Props = { params: Promise<{ slug: string }> };
+
+/** Lets the static preview pre-render every home (public view only). */
+export async function generateStaticParams() {
+  return (await getProperties()).map((p) => ({ slug: p.slug }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;

@@ -3,6 +3,7 @@ import { cache } from 'react';
 import { cookies } from 'next/headers';
 import { randomUUID } from 'node:crypto';
 import { openToken, sealToken } from './signing';
+import { PREVIEW } from './preview';
 import { getMember, normaliseEmail } from './store';
 
 export const SESSION_COOKIE = 'pc_session';
@@ -30,6 +31,7 @@ export interface CurrentMember {
  * The member register is checked on every request, so revoking a member takes effect at once.
  */
 export const getCurrentMember = cache(async (): Promise<CurrentMember | null> => {
+  if (PREVIEW) return null; // static preview: no sign-in, so no members-only data is ever rendered
   const jar = await cookies();
   const session = openToken<SessionPayload>(jar.get(SESSION_COOKIE)?.value, 'session');
   if (!session) return null;

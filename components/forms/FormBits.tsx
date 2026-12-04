@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { startTransition, useActionState, type FormEvent, type ReactNode } from 'react';
+import { startTransition, useActionState, useState, type FormEvent, type ReactNode } from 'react';
+import { PREVIEW } from '@/lib/preview';
 import { CONSENT_PURPOSE, HONEYPOT_FIELD, initialFormState, type FormState } from '@/lib/consent';
 import type { FormId } from '@/lib/store';
 import { Ph } from '../Ph';
@@ -15,12 +16,18 @@ type Action = (prev: FormState, data: FormData) => Promise<FormState>;
  */
 export function useServerForm(action: Action) {
   const [state, formAction, pending] = useActionState(action, initialFormState);
+  const [previewState, setPreviewState] = useState<FormState | null>(null);
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (PREVIEW) {
+      // Static preview: nothing is sent or stored.
+      setPreviewState({ status: 'error', message: 'This is a design preview. Forms are not active here, so nothing was sent.' });
+      return;
+    }
     const data = new FormData(e.currentTarget);
     startTransition(() => formAction(data));
   };
-  return { state, pending, formProps: { action: formAction, onSubmit } };
+  return { state: previewState ?? state, pending, formProps: { action: formAction, onSubmit } };
 }
 
 /** Hidden field that only bots fill in. */

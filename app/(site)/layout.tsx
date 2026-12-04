@@ -3,6 +3,7 @@ import { Header } from '@/components/Header';
 import { isPlaceholder } from '@/components/Ph';
 import { getSite } from '@/lib/content';
 import { siteUrl } from '@/lib/mail';
+import { PREVIEW } from '@/lib/preview';
 
 /** Organisation / RealEstateAgent structured data. No Offer or price markup anywhere. */
 async function OrganizationJsonLd() {
@@ -34,6 +35,9 @@ async function OrganizationJsonLd() {
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="pc">
+      {PREVIEW && (
+        <p className="preview-bar">Design preview. Forms and member sign-in are not active on this site.</p>
+      )}
       <Header />
       {children}
       <Footer />

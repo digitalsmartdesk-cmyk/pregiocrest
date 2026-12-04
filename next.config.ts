@@ -8,7 +8,22 @@ const securityHeaders = [
   { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
 ];
 
-const nextConfig: NextConfig = {
+const preview = process.env.NEXT_PUBLIC_STATIC_PREVIEW === '1';
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
+/**
+ * Static design preview for GitHub Pages (`npm run build:preview`): exported HTML under a
+ * base path, images served as-is, and the server actions replaced by inactive stand-ins.
+ */
+const previewConfig: NextConfig = {
+  output: 'export',
+  basePath,
+  trailingSlash: true,
+  images: { loader: 'custom', loaderFile: './lib/image-loader.ts' },
+  turbopack: { resolveAlias: { '@/app/actions': './lib/actions-preview.ts' } },
+};
+
+const nextConfig: NextConfig = preview ? previewConfig : {
   poweredByHeader: false,
   images: {
     formats: ['image/avif', 'image/webp'],
